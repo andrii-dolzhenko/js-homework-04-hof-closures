@@ -1,5 +1,15 @@
 # ДЗ #4
 
+## Demo
+
+GitHub Pages demo:
+
+```text
+https://andrii-dolzhenko.github.io/js-homework-04-hof-closures/
+```
+
+The demo page runs the homework modules in the browser and shows `console.log` output directly on the page.
+
 ## 1. Завантажуємо репозиторій та розгортаємо проект
 
 `npm install`
